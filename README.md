@@ -1,43 +1,28 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
-<h2 align="center">Hi 👋! My name is Berzan and I'm a Software Engineering student & Game Developer, from Türkiye.</h2>
+<h2 align="left">Hi 👋! I'm a Game Developer, from Türkiye (I am gay!).</h2>
 
 
-
-<div align="center">
+<div align="left">
   <img height="200" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExams2d2wxdnE1OWdoMWlidndqNjBkcDZjZmt3Mmtwb3U3eHNmcWxhOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7qE1YN7aBOFPRw8E/giphy.gif" />
 </div>
-
-
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Berzanu10&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-  <img src="https://streak-stats.demolab.com?user=Berzanu10&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
-</div>
-
 
 
 ### Languages and Tools:
 
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="30" alt="godot logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="30" alt="unity logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="30" alt="unrealengine logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" />
+  <img src="https://skillicons.dev/icons?i=c" height="30" alt="c logo" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="30" alt="cplusplus logo" />
+  <img src="https://skillicons.dev/icons?i=cs" height="30" alt="csharp logo" />
+  <img src="https://skillicons.dev/icons?i=py" height="30" alt="python logo" />
+  <img src="https://skillicons.dev/icons?i=html" height="30" alt="html5 logo" />
+  <img src="https://skillicons.dev/icons?i=css" height="30" alt="css3 logo" />
+  <img src="https://skillicons.dev/icons?i=js" height="30" alt="javascript logo" />
+  <img src="https://skillicons.dev/icons?i=git" height="30" alt="git logo" />
+  <img src="https://skillicons.dev/icons?i=godot" height="30" alt="godot logo" />
+  <img src="https://skillicons.dev/icons?i=unity" height="30" alt="unity logo" />
+  <img src="https://skillicons.dev/icons?i=unreal" height="30" alt="unrealengine logo" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="30" alt="vscode logo" />
 </div>
-
 
 
 ### Contact & Socials:
@@ -58,15 +43,12 @@
   </a>
 </div>
 
+<br>
 
-
-###
-
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Berzanu10.Berzanu10&"  />
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Berzanu10&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=Berzanu10&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
 </div>
 
-
-###
+  [![Commit Kingdom](https://api.commitkingdom.com/cards/_b76-hZzT1aMthvqeMyRQ4m8.svg?period=day&lang=tr)](https://commitkingdom.com)
 
