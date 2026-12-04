@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! I'm a Game Developer, from Türkiye (I am gay!).</h2>
+<h2 align="left">Hi 👋! I'm a Game Developer, from Türkiye.</h2>
 
 
 <div align="left">
